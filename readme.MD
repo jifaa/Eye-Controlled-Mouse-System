@@ -38,7 +38,7 @@ Sistem ini terdiri dari 3 tahap utama: Persiapan Data, Pelatihan Model, dan Menj
 
 ### Tahap 1: Persiapan Data (Opsional jika sudah ada dataset)
 Jika Anda ingin melatih model dengan data mata Anda sendiri:
-1.  Siapkan foto wajah Anda melihat ke 5 arah berbeda.
+1.  Siapkan foto wajah Anda melihat ke 5 arah berbeda sebanyak mungkin.
 2.  Masukkan foto ke dalam folder `dataset_raw/` sesuai kategorinya:
     *   `dataset_raw/atas/`
     *   `dataset_raw/bawah/`
